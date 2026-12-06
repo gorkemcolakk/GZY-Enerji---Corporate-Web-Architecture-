@@ -54,8 +54,9 @@ Projenin yayındaki haline aşağıdaki linkten ulaşabilirsiniz:
 | 🚀 **Performans** | Vanilla JS ve optimize edilmiş görseller ile ışık hızında yükleme süreleri. |
 | 📱 **Responsive** | Tüm mobil, tablet ve masaüstü cihazlar için %100 uyumlu tasarım. |
 | 🔍 **SEO** | Semantik HTML5 yapısı ve SEO meta veri optimizasyonu. |
-| 🎨 **Aesthetics** | Koyu mod teması, modern tipografi (Inter & Space Grotesk) ve cam (glassmorphism) efektleri. |
-| ⚡ **Etkileşim** | Özel particle efektleri, dinamik rakam sayaçları ve akıcı scroll animasyonları. |
+| 🎨 **Tasarım** | Lacivert + elektrik sarısı kurumsal tema, Inter / Inter Tight / JetBrains Mono tipografi, açık-koyu bölüm ritmi. |
+| ⚡ **Etkileşim** | Referans filtreleme, hizmetten forma tek tıkla teklif, doğrulamalı form (WhatsApp / e-posta), SSS akordeonu, sayaçlar. |
+| ♿ **Erişilebilirlik** | Skip link, klavye odak stilleri, `prefers-reduced-motion` desteği, ARIA etiketleri. |
 
 ---
 

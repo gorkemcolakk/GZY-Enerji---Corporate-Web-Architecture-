@@ -3,165 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GZY Enerji | KVKK Gizlilik Politikası</title>
+    <title>KVKK Gizlilik Politikası | GZY Enerji</title>
     <meta name="description" content="GZY Enerji KVKK Gizlilik Politikası ve Kişisel Verilerin Korunması Hakkında Bilgilendirme.">
-    <meta name="robots" content="noindex, nofollow">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#0b1220">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%230ea5e9'/%3E%3Cstop offset='100%25' style='stop-color:%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext y='85' font-size='80' font-weight='900' font-family='Arial' fill='url(%23g)'%3E⚡%3C/text%3E%3C/svg%3E">
-
-    <style>
-        .static-page-header {
-            padding: 180px 0 80px;
-            background: var(--bg-secondary);
-            text-align: center;
-            border-bottom: 1px solid var(--border-subtle);
-        }
-        
-        .static-content {
-            padding: 80px 0;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .policy-section {
-            margin-bottom: 40px;
-        }
-
-        .policy-section h2 {
-            font-family: var(--font-display);
-            color: var(--accent-blue-light);
-            margin-bottom: 20px;
-            font-size: 24px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .policy-section h2::before {
-            content: '';
-            width: 4px;
-            height: 24px;
-            background: var(--gradient-primary);
-            border-radius: 2px;
-        }
-
-        .policy-section p {
-            color: var(--text-secondary);
-            margin-bottom: 16px;
-            line-height: 1.8;
-        }
-
-        .policy-list {
-            list-style: none;
-            margin-left: 16px;
-        }
-
-        .policy-list li {
-            position: relative;
-            padding-left: 24px;
-            margin-bottom: 12px;
-            color: var(--text-secondary);
-        }
-
-        .policy-list li::before {
-            content: '⚡';
-            position: absolute;
-            left: 0;
-            color: var(--accent-amber);
-            font-size: 14px;
-        }
-
-        .last-update {
-            margin-top: 60px;
-            padding-top: 40px;
-            border-top: 1px solid var(--border-subtle);
-            color: var(--text-muted);
-            font-size: 14px;
-            text-align: center;
-        }
-        
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 24px;
-            color: var(--accent-blue-light);
-            font-weight: 600;
-            transition: transform 0.3s ease;
-        }
-        
-        .back-link:hover {
-            transform: translateX(-4px);
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2.0">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1220'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7l1-9z' fill='%23f5b301'/%3E%3C/svg%3E">
 </head>
 <body>
-    <!-- Preloader -->
-    <div id="preloader" class="preloader">
-        <div class="preloader-inner">
-            <div class="preloader-bolt">⚡</div>
-            <div class="preloader-text">GZY ENERJİ</div>
-        </div>
-    </div>
+    <a class="skip-link" href="#main">İçeriğe geç</a>
 
-    <!-- Navbar -->
-    <nav id="navbar" class="navbar scrolled">
-        <div class="nav-container">
-            <a href="index.html#ana-sayfa" class="nav-logo" id="nav-logo">
-                <span class="logo-icon">⚡</span>
-                <span class="logo-text">GZY<span class="logo-accent">ENERJİ</span></span>
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="GZY Enerji ana sayfa">
+                <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7"/><path d="M18 4 8 18h7l-2 10 11-15h-7l1-9z"/></svg></span>
+                <span class="brand-name">GZY<strong>Enerji</strong></span>
             </a>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html#ana-sayfa" class="nav-link">Ana Sayfa</a></li>
-                <li><a href="index.html#hizmetler" class="nav-link">Hizmetler</a></li>
-                <li><a href="index.html#referanslar" class="nav-link">Referanslar</a></li>
-                <li><a href="index.html#hakkimizda" class="nav-link">Hakkımızda</a></li>
-                <li><a href="index.html#iletisim" class="nav-link">İletişim</a></li>
-            </ul>
-            <a href="tel:05510080594" class="nav-cta" id="nav-cta">
-                <span class="cta-icon">📞</span>
-                <span class="cta-text">Hemen Arayın</span>
-            </a>
-        </div>
-    </nav>
-
-    <header class="static-page-header">
-        <div class="container">
-            <a href="index.html" class="back-link">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M19 12H5M12 19l-7-7 7-7"/>
-                </svg>
-                Ana Sayfaya Dön
-            </a>
-            <h1 class="hero-title">KVKK <span class="hero-title-accent">Gizlilik Politikası</span></h1>
-            <p class="section-desc">Kişisel verilerinizin korunması ve güvenliği bizim için önceliklidir.</p>
+            <div class="header-actions">
+                <a href="tel:+905510080594" class="header-phone">
+                    <span class="header-phone-label">Hemen arayın</span>
+                    <span class="header-phone-num">0551 008 0594</span>
+                </a>
+                <a href="index.html#iletisim" class="btn btn-primary btn-sm">Teklif Alın</a>
+            </div>
         </div>
     </header>
 
-    <main class="static-content">
-        <div class="container">
-            <section class="policy-section">
-                <h2>1. Veri Sorumlusu</h2>
-                <p>
-                    6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, <strong>GZY Enerji</strong> (bundan sonra "Şirket" olarak anılacaktır) olarak, 
-                    veri sorumlusu sıfatıyla, kişisel verilerinizi aşağıda açıklanan amaçlar kapsamında; hukuka ve dürüstlük kurallarına uygun bir şekilde 
-                    işleyebilecek, kaydedebilecek, saklayabilecek, sınıflandırabilecek ve güncelleyebileceğiz.
-                </p>
+    <main id="main">
+        <div class="page-hero">
+            <div class="container">
+                <a href="index.html" class="back-link">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                    Ana sayfaya dön
+                </a>
+                <h1>KVKK Gizlilik Politikası</h1>
+                <p>Kişisel verilerinizin korunması ve güvenliği bizim için önceliklidir.</p>
+            </div>
+        </div>
+
+        <article class="prose">
+            <section>
+                <h2><span class="mono">01</span> Veri Sorumlusu</h2>
+                <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, <strong>GZY Enerji</strong> (bundan sonra "Şirket" olarak anılacaktır) olarak, veri sorumlusu sıfatıyla, kişisel verilerinizi aşağıda açıklanan amaçlar kapsamında; hukuka ve dürüstlük kurallarına uygun bir şekilde işleyebilecek, kaydedebilecek, saklayabilecek, sınıflandırabilecek ve güncelleyebileceğiz.</p>
             </section>
 
-            <section class="policy-section">
-                <h2>2. İşlenen Kişisel Veriler</h2>
+            <section>
+                <h2><span class="mono">02</span> İşlenen Kişisel Veriler</h2>
                 <p>Web sitemiz üzerinden bizimle iletişime geçtiğinizde veya hizmet teklifi aldığınızda aşağıdaki verileriniz işlenebilir:</p>
-                <ul class="policy-list">
+                <ul>
                     <li>Kimlik Bilgileri: Adınız ve Soyadınız.</li>
                     <li>İletişim Bilgileri: Telefon numaranız ve e-posta adresiniz.</li>
                     <li>Mesaj İçeriği: Bize ilettiğiniz talep ve mesaj detayları.</li>
@@ -169,10 +62,10 @@
                 </ul>
             </section>
 
-            <section class="policy-section">
-                <h2>3. Kişisel Verilerin İşlenme Amacı</h2>
+            <section>
+                <h2><span class="mono">03</span> Kişisel Verilerin İşlenme Amacı</h2>
                 <p>Toplanan kişisel verileriniz şu amaçlarla işlenmektedir:</p>
-                <ul class="policy-list">
+                <ul>
                     <li>Hizmet taleplerinizin karşılanması ve fiyat teklifi sunulması.</li>
                     <li>Sizinle iletişime geçilmesi ve teknik destek sağlanması.</li>
                     <li>Müşteri memnuniyetinin artırılması ve geri bildirim süreçlerinin yönetilmesi.</li>
@@ -180,18 +73,15 @@
                 </ul>
             </section>
 
-            <section class="policy-section">
-                <h2>4. Kişisel Verilerin Aktarımı</h2>
-                <p>
-                    Kişisel verileriniz, yukarıda belirtilen amaçların gerçekleştirilmesi doğrultusunda, yasal yükümlülüklerimiz çerçevesinde 
-                    yetkili kamu kurum ve kuruluşları ile paylaşılabilir. Üçüncü şahıslara veri aktarımı, veri sahibinin açık rızası olmaksızın yapılmaz.
-                </p>
+            <section>
+                <h2><span class="mono">04</span> Kişisel Verilerin Aktarımı</h2>
+                <p>Kişisel verileriniz, yukarıda belirtilen amaçların gerçekleştirilmesi doğrultusunda, yasal yükümlülüklerimiz çerçevesinde yetkili kamu kurum ve kuruluşları ile paylaşılabilir. Üçüncü şahıslara veri aktarımı, veri sahibinin açık rızası olmaksızın yapılmaz.</p>
             </section>
 
-            <section class="policy-section">
-                <h2>5. Veri Sahibinin Hakları</h2>
+            <section>
+                <h2><span class="mono">05</span> Veri Sahibinin Hakları</h2>
                 <p>KVKK'nın 11. maddesi uyarınca herkes, veri sorumlusuna başvurarak kendisiyle ilgili şu haklara sahiptir:</p>
-                <ul class="policy-list">
+                <ul>
                     <li>Kişisel verisinin işlenip işlenmediğini öğrenme.</li>
                     <li>Kişisel verileri işlenmişse buna ilişkin bilgi talep etme.</li>
                     <li>Kişisel verilerin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme.</li>
@@ -201,62 +91,20 @@
                 </ul>
             </section>
 
-            <section class="policy-section">
-                <h2>6. İletişim</h2>
-                <p>
-                    KVKK kapsamındaki taleplerinizi ve sorularınızı <strong>vdttgzy@gmail.com</strong> adresine e-posta göndererek 
-                    veya <strong>0551 008 0594</strong> numaralı telefon hattımızdan bizimle iletişime geçerek iletebilirsiniz.
-                </p>
+            <section>
+                <h2><span class="mono">06</span> İletişim</h2>
+                <p>KVKK kapsamındaki taleplerinizi ve sorularınızı <strong><a href="mailto:vdttgzy@gmail.com">vdttgzy@gmail.com</a></strong> adresine e-posta göndererek veya <strong><a href="tel:+905510080594">0551 008 0594</a></strong> numaralı telefon hattımızdan bizimle iletişime geçerek iletebilirsiniz.</p>
             </section>
 
-            <div class="last-update">
-                Son Güncelleme: 6 Nisan 2026
-            </div>
-        </div>
+            <p class="updated">Son güncelleme: 6 Nisan 2026</p>
+        </article>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="index.html#ana-sayfa" class="footer-logo">
-                        <span class="logo-icon">⚡</span>
-                        <span class="logo-text">GZY<span class="logo-accent">ENERJİ</span></span>
-                    </a>
-                    <p class="footer-desc">Profesyonel elektrik ve enerji mühendislik hizmetleri ile projelerinize güç katıyoruz.</p>
-                </div>
-                <div class="footer-links-group">
-                    <h4>Hızlı Erişim</h4>
-                    <ul class="footer-links">
-                        <li><a href="index.html#ana-sayfa">Ana Sayfa</a></li>
-                        <li><a href="index.html#hizmetler">Hizmetler</a></li>
-                        <li><a href="index.html#hakkimizda">Hakkımızda</a></li>
-                        <li><a href="index.html#iletisim">İletişim</a></li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h4>İletişim</h4>
-                    <div class="footer-contact-item">
-                        <span>📞</span>
-                        <a href="tel:05510080594">0551 008 0594</a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 GZY Enerji. Tüm hakları saklıdır. | <a href="kvkk.html" style="text-decoration: underline;">KVKK Gizlilik Politikası</a></p>
-            </div>
+        <div class="container footer-bottom">
+            <p>© 2026 GZY Enerji. Tüm hakları saklıdır.</p>
+            <a href="index.html">Ana sayfa</a>
         </div>
     </footer>
-
-    <script>
-        // Simple preloader removal for the static page
-        window.addEventListener('load', () => {
-            const preloader = document.getElementById('preloader');
-            setTimeout(() => {
-                preloader.classList.add('hidden');
-            }, 600);
-        });
-    </script>
 </body>
 </html>
